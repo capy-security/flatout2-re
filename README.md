@@ -46,10 +46,17 @@ every player and can kick them. Details: `src/native/vlan/SECURITY.md`.
 - `re/` - function lists from Ghidra (`functions.csv`, `d3dx9_30/functions.csv`).
 - `android/` - the Android app.
 
-## Build (desktop, Linux)
+## Build
 
-Needs `python3` with `capstone` and `pefile`, `gcc`, SDL2, and a native DXVK build (default
-`~/flatout2-re-data/deps/dxvk`, override with `DXVK=`).
+Detailed guides for **Arch / CachyOS** (packages, DXVK native, SDK/NDK, Linux host, Android APK):
+
+- [`docs/README.md`](docs/README.md) — index
+- [`docs/prerequisites-arch.md`](docs/prerequisites-arch.md)
+- [`docs/build-linux.md`](docs/build-linux.md) — `fo2-native`
+- [`docs/build-android.md`](docs/build-android.md) — `libmain.so` + APK
+
+Short version (desktop Linux): needs `python3` with `capstone` and `pefile`, `gcc`, SDL2, and a native DXVK build
+(default `~/flatout2-re-data/deps/dxvk`, override with `DXVK=`).
 
     tools/regen.sh          # FlatOut2.exe -> build/recomp/all (needs re/functions.csv)
     tools/regen_extra.sh    # d3dx9_30.dll at 0x10000000 -> build/recomp/d3dx9_30
